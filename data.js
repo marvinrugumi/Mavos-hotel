@@ -87,7 +87,7 @@ const HOTELS = [
     id: "h4",
     name: "The MeeGee",
     city: "Naivasha",
-    stars: 3,
+    stars: 5,
     description: "Lakeside retreat surrounded by yellow-barked acacia trees, ideal for weekend getaways and Hell's Gate excursions.",
     image: "meegee.jpg",
     rooms: [
