@@ -107,7 +107,7 @@ const HOTELS = [
         price: 185,
         qty: 2,
         amenities: ["Fireplace", "Kitchenette", "Breakfast Included", "Free Parking"],
-        image: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=300&q=80"
+        image: "meegee.jpg"
       }
     ]
   }
