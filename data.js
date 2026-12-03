@@ -109,9 +109,7 @@ const HOTELS = [
         amenities: ["Fireplace", "Kitchenette", "Breakfast Included", "Free Parking"],
         image: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=300&q=80"
       }
-    ]
-  }
-];
+      
 {
     id: "h4", // Change to a unique ID (e.g., h4, h5)
     name: "The Hotel MeeGee",
