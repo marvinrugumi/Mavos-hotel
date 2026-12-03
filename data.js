@@ -109,32 +109,6 @@ const HOTELS = [
         amenities: ["Fireplace", "Kitchenette", "Breakfast Included", "Free Parking"],
         image: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=300&q=80"
       }
-      
-{
-    id: "h4", // Change to a unique ID (e.g., h4, h5)
-    name: "The Hotel MeeGee",
-    location: "Naivasha, Kenya",
-    stars: 4, // Rating from 1 to 5
-    description: "Lake side retrate surrounded with the great mountains and a nice veiw of the abader ranges.",
-    image: "https://www.google.com/search?sca_esv=07fdf34ac10a732f&sxsrf=AKL5yDiYAIYqe5wXhvppYfMq-c1MIzSLJg:1796325120267&udm=2&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVdLmrLcUHX_SwxOCJnubtIIfkFBtNyvuNluxGIMJwZYVeB_zfW2vYqTtsxNJ6zsxSIbrIbq2h5Oc1XVvYLXA_Y8ka3t-Rlp8mLm46YlHdzsQvhDAHYWrmCYJNROCRtGynDwekw3CwZPCGFDaT5XOFv7I7EXZFhxe8RJxyitQowrTabTJRg&q=the+he+hotel+mee+gee&sa=X&ved=2ahUKEwip3sbF-LeYAxUR9gIHHR_rEJ8QtKgLegQIHRAB&biw=1366&bih=641&dpr=1#sv=CAMSURoyKhBlLWRmd2FrX3N3OWVaZ3VNMg5kZndha19zdzllWmd1TToON0N6NkNFMzRZdFU0Q00gBCoXCgFzEhBlLWRmd2FrX3N3OWVaZ3VNGAEwARgHIMbN7iFKCBACGAEgAigB", // Or paste a full web URL like "https://..."
-    rooms: [
-      {
-        id: "r1",
-        type: "Standard Double Room",
-        cap: 4, // Max number of guests
-        price: 120, // Price per night
-        qty: 5, // Number of available rooms
-        amenities: ["Free Wi-Fi", "Breakfast Included", "Free Parking", "Air Conditioning"],
-        image: "meegee.jpg"
-      },
-      {
-        id: "r2",
-        type: "Deluxe Suite",
-        cap: 4,
-        price: 220,
-        qty: 2,
-        amenities: ["Ocean View", "Balcony", "King Bed", "buffet"],
-        image: "meegee room.jpg"
-      }
     ]
   }
+];
