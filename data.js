@@ -97,7 +97,7 @@ const HOTELS = [
         cap: 2,
         price: 110,
         qty: 5,
-        amenities: ["Free Wi-Fi", "Breakfast Included", "Free Parking", "Lake Access"],
+        amenities: ["Free Wi-Fi", "Breakfast Included","Lake view"],
         image: "meegee room.jpg"
       },
       {
@@ -106,7 +106,7 @@ const HOTELS = [
         cap: 4,
         price: 185,
         qty: 2,
-        amenities: ["Fireplace", "Kitchenette", "Breakfast Included", "Free Parking"],
+        amenities: ["Fireplace", "Kitchenette", "Breakfast Included",],
         image: "dinning.jpg"
       }
     ]
