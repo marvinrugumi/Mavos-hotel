@@ -85,20 +85,20 @@ const HOTELS = [
   },
   {
     id: "h4",
-    name: "Lake Naivasha Acacia Lodge",
+    name: "The MeeGee",
     city: "Naivasha",
     stars: 3,
     description: "Lakeside retreat surrounded by yellow-barked acacia trees, ideal for weekend getaways and Hell's Gate excursions.",
-    image: "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=800&q=80",
+    image: "meegee.jpg",
     rooms: [
       {
         id: "r1",
-        type: "Acacia Standard Twin",
+        type: "Mountain view ",
         cap: 2,
         price: 110,
         qty: 5,
         amenities: ["Free Wi-Fi", "Breakfast Included", "Free Parking", "Lake Access"],
-        image: "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=300&q=80"
+        image: "meegee room.jpg"
       },
       {
         id: "r2",
@@ -107,7 +107,7 @@ const HOTELS = [
         price: 185,
         qty: 2,
         amenities: ["Fireplace", "Kitchenette", "Breakfast Included", "Free Parking"],
-        image: "meegee.jpg"
+        image: "hotel.jpg"
       }
     ]
   }
