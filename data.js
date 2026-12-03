@@ -93,7 +93,7 @@ const HOTELS = [
     rooms: [
       {
         id: "r1",
-        type: "Mountain view ",
+        type: "Room view ",
         cap: 2,
         price: 110,
         qty: 5,
@@ -102,12 +102,12 @@ const HOTELS = [
       },
       {
         id: "r2",
-        type: "Lakeside Family Cottage",
+        type: "Dinning cottage",
         cap: 4,
         price: 185,
         qty: 2,
         amenities: ["Fireplace", "Kitchenette", "Breakfast Included", "Free Parking"],
-        image: "hotel.jpg"
+        image: "dinning.jpg"
       }
     ]
   }
